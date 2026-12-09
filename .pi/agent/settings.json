@@ -1,20 +1,28 @@
 {
-  "lastChangelogVersion": "1.4.0",
-  "theme": "everforest",
-  "defaultProvider": "databricks",
-  "defaultModel": "databricks-glm-5-3-flash",
-  "defaultThinkingLevel": "medium",
-  "extensions": [
-    "~/.pi/extensions/oncall-sidebar.ts"
-  ],
-  "warnings": {
-    "anthropicExtraUsage": false
+  "compaction": {
+    "reserveTokens": 50000
   },
+  "defaultModel": "databricks-glm-5-3-flash",
+  "defaultProvider": "databricks",
+  "defaultThinkingLevel": "medium",
+  "extensionChangelogVersions": {
+    "{\"source\":\"https://github.com/yeliu84/pi-model-router\",\"scope\":\"user\"}": "0.5.5"
+  },
+  "extensions": [
+    "~/.pi/extensions/oncall-sidebar.ts",
+    "~/.pi/agent/node_modules/@squareup/pi-databricks"
+  ],
+  "hideThinkingBlock": true,
+  "lastChangelogVersion": "1.5.2",
   "packages": [
     "ssh://org-49461806@github.com/squareup/pi-extensions.git",
     "https://github.com/yeliu84/pi-model-router",
     "npm:pi-fullscreen",
-    "npm:pi-vimmode"
+    "npm:pi-vimmode",
+    "~/.pi/agent/npm/node_modules/@squareup/pi-databricks"
   ],
-  "hideThinkingBlock": true
+  "theme": "everforest",
+  "warnings": {
+    "anthropicExtraUsage": false
+  }
 }
